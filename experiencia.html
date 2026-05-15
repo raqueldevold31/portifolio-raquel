@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raquel Paim - Experiência Profissional</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Sobre</a></li>
+                <li><a href="experiencia.html" class="active">Experiência</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Percurso Profissional</h1>
+        <p>Aqui encontras o meu histórico profissional.</p>
+
+        <div id="filtros">
+            <button onclick="filtrar('Todos')">Todos</button>
+            <button onclick="filtrar('Administrativa')">Administrativa</button>
+            <button onclick="filtrar('Produção')">Produção</button>
+            <button onclick="filtrar('Artes')">Artes</button>
+        </div>
+
+        <section id="lista-experiencia" class="grid-container">
+            </section>
+
+        <div id="estado-vazio" style="display: none;">
+            <p>Sem dados para esta categoria.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Raquel Paim Freitas </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
